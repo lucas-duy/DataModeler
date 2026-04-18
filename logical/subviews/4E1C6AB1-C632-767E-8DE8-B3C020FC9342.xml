@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="4E1C6AB1-C632-767E-8DE8-B3C020FC9342">
+<createdBy>labsfiap</createdBy>
+<modifiedBy>labsfiap</modifiedBy>
+<createdTime>2026-04-17 22:37:21 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="93A4E926-1616-07CD-F355-B99835926E2C" otype="Entity" vid="D68BAA01-B151-E768-7BF2-D78D238B6834">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="601" y="94" width="124" height="82"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="93AC833C-7B33-19E3-997B-BE7FD7C6E0C9" otype="Entity" vid="FF136AA1-3F73-C8DD-DFAB-D74BCA57ADDF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="99" y="88" width="123" height="82"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A5185AD5-7D6F-58A3-8B9A-A550D60E2239" otype="Entity" vid="597411BE-731C-51E4-600C-18C786D3B925">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="345" y="89" width="130" height="82"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="AFC821DA-5BEE-2C35-F795-D5368AB96B58" otype="Relation" vid_source="597411BE-731C-51E4-600C-18C786D3B925" vid_target="D68BAA01-B151-E768-7BF2-D78D238B6834">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="475" y="120"/>
+<point x="601" y="120"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="F5CEFABE-B818-76AE-1409-959C1B62C9C1" otype="Relation" vid_source="FF136AA1-3F73-C8DD-DFAB-D74BCA57ADDF" vid_target="597411BE-731C-51E4-600C-18C786D3B925">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="222" y="114"/>
+<point x="345" y="114"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

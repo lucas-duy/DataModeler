@@ -1,0 +1,117 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A5185AD5-7D6F-58A3-8B9A-A550D60E2239" name="Matricula">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:00 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cd_matricula" id="F40055AD-EA2F-0A6E-62AA-04051BA3043F">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:23 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_matricula" id="70BDA437-B982-75A7-8355-1C5CDCE2A1CE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:23 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dt_situacao" id="55B77DF2-C0E4-11D0-7AC3-85D767CEA23B">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:23 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="semestre_letivo" id="9DB8DD04-7C86-FD1A-41E1-1A0EEADA4277">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:23 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cd_aluno" id="76F5AD9E-32C7-A35E-5489-C14C9035DD0A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:02:04 UTC</createdTime>
+<generatorID>F5CEFABE-B818-76AE-1409-959C1B62C9C1</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<referedAttribute>9B90C428-7CDD-4EBE-1E1A-2E13FA7F7BFE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cd_disciplina" id="77ED72EF-3D72-B5AD-98FD-BAEB34F5FBB8">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:02:29 UTC</createdTime>
+<generatorID>AFC821DA-5BEE-2C35-F795-D5368AB96B58</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<referedAttribute>F9D0609D-9A24-CA2F-CFDA-1F885D10EC25</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="74E85093-E7A3-E8A1-A83B-A0A4451981B8" name="Matricula PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:45:36 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F40055AD-EA2F-0A6E-62AA-04051BA3043F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

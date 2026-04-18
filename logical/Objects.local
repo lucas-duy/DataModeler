@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="93AC833C-7B33-19E3-997B-BE7FD7C6E0C9" name="Aluno" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1E4D2514-E7FC-F326-6A63-38DA33836502" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="93A4E926-1616-07CD-F355-B99835926E2C" name="Disciplina" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1E4D2514-E7FC-F326-6A63-38DA33836502" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="A5185AD5-7D6F-58A3-8B9A-A550D60E2239" name="Matricula" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="1E4D2514-E7FC-F326-6A63-38DA33836502" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="F5CEFABE-B818-76AE-1409-959C1B62C9C1" name="Relation_3" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="1E4D2514-E7FC-F326-6A63-38DA33836502" propertySourceId="93AC833C-7B33-19E3-997B-BE7FD7C6E0C9" propertyTargetId="A5185AD5-7D6F-58A3-8B9A-A550D60E2239"/>
+   <object objectType="Relation" objectID="AFC821DA-5BEE-2C35-F795-D5368AB96B58" name="Relation_4" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="1E4D2514-E7FC-F326-6A63-38DA33836502" propertySourceId="A5185AD5-7D6F-58A3-8B9A-A550D60E2239" propertyTargetId="93A4E926-1616-07CD-F355-B99835926E2C"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

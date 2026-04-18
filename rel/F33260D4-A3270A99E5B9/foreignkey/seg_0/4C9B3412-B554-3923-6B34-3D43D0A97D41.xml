@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4C9B3412-B554-3923-6B34-3D43D0A97D41" containerWithKeyObject="B201C7DD-0AF9-50C6-0920-92E330D9AA9B" localFKIndex="CB9FAB53-D44C-EC9D-F1CA-FEB9C9148F18" name="Matricula_Aluno_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>F5CEFABE-B818-76AE-1409-959C1B62C9C1</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<referredTableLongName>Aluno</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>12F41944-B07A-C94C-CD42-0897939C9131</referredTableID>
+<keyObject>F2600415-395A-85DE-42EC-FECABA6C59F3</keyObject>
+<referredKeyID>F2600415-395A-85DE-42EC-FECABA6C59F3</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cd_aluno</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1B7CCB3A-81D6-8577-8714-04C204489A28" containerWithKeyObject="B201C7DD-0AF9-50C6-0920-92E330D9AA9B" localFKIndex="BA7E02E1-1AED-2E6E-B1DA-46649E4DC045" name="Matricula_Disciplina_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>AFC821DA-5BEE-2C35-F795-D5368AB96B58</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<referredTableLongName>Disciplina</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>565FD48A-38D5-04F9-2D0D-5D01741C5443</referredTableID>
+<keyObject>CD58BEE6-B3D6-E533-CA1B-77D98B29BB86</keyObject>
+<referredKeyID>CD58BEE6-B3D6-E533-CA1B-77D98B29BB86</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cd_disciplina</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

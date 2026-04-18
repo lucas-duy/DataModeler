@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="93AC833C-7B33-19E3-997B-BE7FD7C6E0C9" name="Aluno">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:37:21 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cd_aluno" id="9B90C428-7CDD-4EBE-1E1A-2E13FA7F7BFE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:37:31 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm_aluno" id="2C1CF3A8-E3DC-31EE-BAA9-4AB08EAEFF98">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:37:32 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nm_matricula" id="532BC086-D85B-9D79-5DF2-FEC8F90E1E9A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:37:32 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ds_curso" id="29BC57D3-6577-50E6-232B-76BB0DC8B8BE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:37:32 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7B904FD3-C145-86FC-F5ED-46F03B12BDE8" name="Aluno PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 22:38:57 UTC</createdTime>
+<ownerDesignName>DataModeler</ownerDesignName>
+<engineerTo>
+<item key="F33260D4-4FFA-D494-2999-A3270A99E5B9" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9B90C428-7CDD-4EBE-1E1A-2E13FA7F7BFE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

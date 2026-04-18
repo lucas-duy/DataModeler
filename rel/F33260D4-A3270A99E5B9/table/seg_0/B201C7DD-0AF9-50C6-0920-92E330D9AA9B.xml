@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B201C7DD-0AF9-50C6-0920-92E330D9AA9B" name="Matricula">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>A5185AD5-7D6F-58A3-8B9A-A550D60E2239</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cd_matricula" id="2F5980D6-0C11-49FE-EE23-93DB19A44918">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>F40055AD-EA2F-0A6E-62AA-04051BA3043F</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_matricula" id="DB920775-04D9-4665-DA13-753EE967BACD">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>70BDA437-B982-75A7-8355-1C5CDCE2A1CE</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dt_situacao" id="AAC94736-3719-EF3F-8C5F-9EC896EC0D87">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>55B77DF2-C0E4-11D0-7AC3-85D767CEA23B</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="semestre_letivo" id="E4DFF927-9E6C-011F-D968-3B3BC01E2097">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>9DB8DD04-7C86-FD1A-41E1-1A0EEADA4277</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Aluno_cd_aluno" id="1B25252D-0D4C-39EF-E81F-D0612DF59909">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>76F5AD9E-32C7-A35E-5489-C14C9035DD0A</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4C9B3412-B554-3923-6B34-3D43D0A97D41" referredColumn="E67C75DC-ABE1-D475-1B1D-38E5166D3832"/>
+</associations>
+</Column>
+<Column name="Disciplina_cd_disciplina" id="A4E33FB1-8A67-C06A-51B7-3659755F102A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>77ED72EF-3D72-B5AD-98FD-BAEB34F5FBB8</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1B7CCB3A-81D6-8577-8714-04C204489A28" referredColumn="B6628811-D36E-8927-5F10-FE0D357E0468"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7A562ED9-782B-D4CA-10E8-343E8BC6CB09" name="Matricula_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>74E85093-E7A3-E8A1-A83B-A0A4451981B8</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2F5980D6-0C11-49FE-EE23-93DB19A44918"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CB9FAB53-D44C-EC9D-F1CA-FEB9C9148F18" name="Matricula_Aluno_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>F5CEFABE-B818-76AE-1409-959C1B62C9C1</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B25252D-0D4C-39EF-E81F-D0612DF59909"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BA7E02E1-1AED-2E6E-B1DA-46649E4DC045" name="Matricula_Disciplina_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>AFC821DA-5BEE-2C35-F795-D5368AB96B58</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A4E33FB1-8A67-C06A-51B7-3659755F102A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

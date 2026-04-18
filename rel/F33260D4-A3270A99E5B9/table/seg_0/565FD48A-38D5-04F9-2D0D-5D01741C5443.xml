@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="565FD48A-38D5-04F9-2D0D-5D01741C5443" name="Disciplina">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>93A4E926-1616-07CD-F355-B99835926E2C</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cd_disciplina" id="B6628811-D36E-8927-5F10-FE0D357E0468">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>F9D0609D-9A24-CA2F-CFDA-1F885D10EC25</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nm_disciplina" id="49A5B7DC-16DA-19BB-F72B-03C216350424">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>9B54E262-CAA7-4564-EC82-21D7CE169FCD</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="carga_horaria" id="051C4298-1A00-DCB9-5808-59048C0AC329">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>BAE91F68-2D59-DA60-6CEA-CEF9101D8AFB</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ds_semestre" id="77C664F6-0D41-9848-0AC1-44566615C7BE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>B9FE70BB-B19F-A18C-4334-98F478AFCC9B</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CD58BEE6-B3D6-E533-CA1B-77D98B29BB86" name="Disciplina_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-17 23:40:16 UTC</createdTime>
+<generatorID>57A32653-CE29-C2D9-FA69-0D3BBD3C02EE</generatorID>
+<ownerDesignName>DataModeler</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B6628811-D36E-8927-5F10-FE0D357E0468"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
